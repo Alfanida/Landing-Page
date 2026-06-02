@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kampus Tiket | Hubungi Kami</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        .icon-ticket::before { content: "🎟️"; } .icon-contact::before { content: "📞"; }
+        .icon-location::before { content: "📍"; } .icon-phone::before { content: "☎️"; } .icon-mail::before { content: "📧"; }
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <div class="container">
+            <div class="logo"><span class="icon-ticket"></span> Kampus Tiket</div>
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="beranda.html">Beranda</a></li>
+                    <li><a href="jelajah.html">Jelajah</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="hubungi.html" class="active">Hubungi Kami</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hubungi" class="section">
+            <div class="container">
+                <h2><span class="icon-contact"></span> Hubungi Kami</h2>
+                <p class="section-subtitle">Punya pertanyaan? Hubungi kami melalui informasi di bawah atau kirimkan pesan Anda.</p>
+
+                <div class="contact-info">
+                    <div class="info-item">
+                        <div class="icon-location"></div>
+                        <h3>Alamat</h3>
+                        <p>Gedung Pusat Administrasi Kampus A, Jl. Inovasi No. 1, Jakarta</p>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon-phone"></div>
+                        <h3>Telepon</h3>
+                        <p><a href="tel:+6281234567890">+62 812 3456 7890</a> (Layanan Pelanggan)</p>
+                    </div>
+                    <div class="info-item">
+                        <div class="icon-mail"></div>
+                        <h3>Email</h3>
+                        <p><a href="mailto:support@kampustiket.ac.id">support@kampustiket.ac.id</a></p>
+                    </div>
+                </div>
+
+                <form class="contact-form">
+                    <h3 style="text-align:center; margin-bottom: 25px;">Kirim Pesan Cepat</h3>
+                    <input type="text" placeholder="Nama Lengkap" required>
+                    <input type="email" placeholder="Email Anda" required>
+                    <textarea placeholder="Pesan Anda..." rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Kampus Tiket. Hak Cipta Dilindungi.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a> |
+                <a href="#">Instagram</a> |
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        document.querySelector('.nav-toggle').addEventListener('click', function() {
+            document.getElementById('nav-menu').classList.toggle('active');
+            this.classList.toggle('active');
+        });
+    </script>
+</body>
+</html>

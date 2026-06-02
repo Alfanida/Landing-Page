@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kampus Tiket | Jelajah Event</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css"> 
+    <style>
+        .icon-search::before { content: "🔍"; } .icon-calendar::before { content: "🗓️"; } .icon-location::before { content: "📍"; }
+        .icon-ticket::before { content: "🎟️"; } 
+    </style>
+</head>
+
+<body>
+    <header id="header">
+        <div class="container">
+            <div class="logo"><span class="icon-ticket"></span> Kampus Tiket</div>
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="beranda.html">Beranda</a></li>
+                    <li><a href="jelajah.html" class="active">Jelajah</a></li>
+                    <li><a href="tentang.html">Tentang</a></li>
+                    <li><a href="hubungi.html">Hubungi Kami</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
+        </div>
+    </header>
+
+    <main>
+       <section id="jelajah" class="section">
+        <div class="container">
+        <h2><span class="icon-search"></span> Jelajahi Event Populer</h2>
+        <p class="section-subtitle">Pilih event, lihat detail, dan pesan tiket Anda segera!</p>
+
+        <div class="card-grid">
+            
+            <div class="card event-card">
+                <img src="images/seminar.jpg" alt="Foto Seminar Nasional IT" class="card-image event-photo"> 
+                
+                <h3>Seminar Nasional IT: AI & Masa Depan</h3>
+                <p><span class="icon-calendar"></span> 20 Nov 2025 | <span class="icon-location"></span> Gedung Serbaguna A</p>
+                <p>Tiket Tersedia: 500 kursi</p>
+                <a href="#beli-tiket" class="btn btn-primary">Beli Tiket</a>
+            </div>
+            
+            <div class="card event-card">
+                 <img src="images/konser.jpg" alt="Foto Konser Musik Kampus" class="card-image event-photo">
+                
+                <h3>Campus Festival: Sound of Youth</h3>
+                <p><span class="icon-calendar"></span> 10 Des 2025 | <span class="icon-location"></span> Lapangan Utama B</p>
+                <p>Tiket Tersedia: 2000 tiket</p>
+                <a href="#beli-tiket" class="btn btn-primary">Beli Tiket</a>
+            </div>
+            
+            <div class="card event-card">
+                 <img src="images/workshop.png" alt="Foto Workshop UI/UX" class="card-image event-photo">
+                
+                <h3>Workshop UI/UX Dasar</h3>
+                <p><span class="icon-calendar"></span> 5 Jan 2026 | <span class="icon-location"></span> Ruang Kelas 301</p>
+                <p>Tiket Tersedia: 50 kursi (Terbatas!)</p>
+                <a href="#beli-tiket" class="btn btn-primary">Beli Tiket</a>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+        <section id="beli-tiket" class="section bg-light">
+            <div class="container">
+                <h2><span class="icon-ticket"></span> Pesan Tiket Anda Sekarang</h2>
+                <p class="section-subtitle">Isi formulir ini untuk menyelesaikan pemesanan tiket Anda.</p>
+                <form class="contact-form">
+                    <label for="event-select">Pilih Event:</label>
+                    <select id="event-select" required>
+                        <option value="">-- Pilih Event --</option>
+                        <option value="seminar">Seminar Nasional IT: AI & Masa Depan</option>
+                        <option value="konser">Campus Festival: Sound of Youth</option>
+                        <option value="workshop">Workshop UI/UX Dasar</option>
+                    </select>
+
+                    <label for="jumlah-tiket">Jumlah Tiket:</label>
+                    <input type="number" id="jumlah-tiket" placeholder="Min 1, Maks 5" min="1" max="5" required>
+                    
+                    <label for="nama">Nama Lengkap:</label>
+                    <input type="text" id="nama" placeholder="Sesuai KTP/Kartu Pelajar" required>
+                    
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" placeholder="Contoh: nama@kampus.ac.id" required>
+                    
+                    <button type="submit" class="btn btn-primary">Lanjut ke Pembayaran</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Kampus Tiket. Hak Cipta Dilindungi.</p>
+            <div class="social-links">
+                <a href="#">Facebook</a> |
+                <a href="#">Instagram</a> |
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
